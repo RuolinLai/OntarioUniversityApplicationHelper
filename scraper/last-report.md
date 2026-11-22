@@ -1,4 +1,4 @@
-# Scraper report — 2026-11-15
+# Scraper report — 2026-11-22
 
 ## waterloo
 
@@ -8,7 +8,14 @@
 ## toronto
 
 - Pages checked: 279, programs found: 349
-- ⚠️ Detail page failed (program kept without it): https://www.utm.utoronto.ca/future-students/programs/exceptionality-human-learning — The operation was aborted due to timeout
+- ⚠️ Detail page failed (program kept without it): https://www.utm.utoronto.ca/future-students/programs/information-security — fetch failed
+- ⚠️ Detail page failed (program kept without it): https://www.utm.utoronto.ca/language-studies/areas-of-study/italian/italian-programs — fetch failed
+- ⚠️ Detail page failed (program kept without it): https://www.utm.utoronto.ca/future-students/programs/mathematical-sciences — fetch failed
+- ⚠️ Detail page failed (program kept without it): https://www.utm.utoronto.ca/future-students/programs/neuroscience — fetch failed
+- ⚠️ Detail page failed (program kept without it): https://www.utm.utoronto.ca/future-students/programs/philosophy — fetch failed
+- ⚠️ Detail page failed (program kept without it): https://www.utm.utoronto.ca/future-students/programs/political-science — fetch failed
+- ⚠️ Detail page failed (program kept without it): https://www.utm.utoronto.ca/future-students/programs/sustainability — fetch failed
+- ⚠️ Detail page failed (program kept without it): https://www.utm.utoronto.ca/future-students/programs/visual-culture-communication — fetch failed
 - Needs review: 1
   - toronto-st-george-european-studies: No required courses found
 - ✅ Updated
@@ -58,33 +65,27 @@
 
 - Added: 0
 - Removed: 0
-- Changed requirements: 29
-  - carleton-accounting: admissionRange
-  - carleton-architectural-studies: admissionRange
-  - carleton-arts: admissionRange
-  - carleton-cognitive-science: admissionRange
-  - carleton-commerce-business: admissionRange
-  - carleton-communication-and-media-studies: admissionRange
-  - carleton-computer-science: admissionRange
-  - carleton-cybersecurity: admissionRange
-  - carleton-data-science: admissionRange
-  - carleton-economics: admissionRange
-  - carleton-engineering: admissionRange
-  - carleton-entrepreneurship: admissionRange
-  - carleton-global-and-international-studies: admissionRange
-  - carleton-health-sciences: admissionRange
-  - carleton-humanities-great-books-includes-hums-biology: admissionRange
-  - carleton-industrial-design: admissionRange
-  - carleton-information-technology: admissionRange
-  - carleton-journalism: admissionRange
-  - carleton-journalism-and-humanities: admissionRange
-  - carleton-mathematics: admissionRange
-  - carleton-media-production-and-design: admissionRange
-  - carleton-music: admissionRange
-  - carleton-nursing-with-rn-prescribing: admissionRange
-  - carleton-public-affairs-and-policy-management: admissionRange
-  - carleton-science: admissionRange
-  - carleton-social-work: admissionRange
-  - tmu-media-production: prerequisites
-  - toronto-mississauga-criminology: admissionRange
+- Changed requirements: 23
   - toronto-mississauga-exceptionality-in-human-learning: admissionRange
+  - toronto-mississauga-information-security: admissionRange
+  - toronto-mississauga-mathematical-sciences: admissionRange
+  - toronto-mississauga-neuroscience: admissionRange
+  - toronto-mississauga-philosophy: admissionRange
+  - toronto-mississauga-political-science: admissionRange
+  - toronto-mississauga-sustainability: admissionRange
+  - toronto-mississauga-visual-culture-and-communication: admissionRange
+  - york-business-administration-bba: supplementary
+  - york-civil-engineering-beng: admissionRange
+  - york-computer-engineering-beng: admissionRange
+  - york-creative-writing-ba: supplementary
+  - york-digital-media-lassonde-ba: admissionRange
+  - york-earth-atmospheric-science-bsc: admissionRange
+  - york-electrical-engineering-beng: admissionRange
+  - york-engineering-beng: admissionRange
+  - york-engineering-intl-development-studies-beng: admissionRange
+  - york-first-year-engineering-core-b-eng: admissionRange
+  - york-french-studies-laps-ba: admissionRange
+  - york-mechanical-engineering-beng: admissionRange
+  - york-mechatronics-engineering-beng: admissionRange
+  - york-software-engineering-beng: admissionRange
+  - york-space-engineering-beng: admissionRange
