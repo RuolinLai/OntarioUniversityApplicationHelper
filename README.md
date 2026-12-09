@@ -1,6 +1,60 @@
 # OntarioU Helper
 
-A website that helps Ontario high school students plan their university applications. See [design.md](design.md) for the full plan.
+A website that helps Ontario high school students plan their university applications: search programs, track your
+marks, see which programs are a safety, match or reach, and keep every deadline on one calendar.
+
+**Live site: https://onuniversityapplicationhelper.web.app**
+
+Program data (980 programs at 11 Ontario universities) is collected from official university websites and refreshed
+every week. See [design.md](design.md) for the full plan.
+
+![Dashboard](public/guide/welcome.png)
+
+## Features
+
+### Search programs
+
+Search by program or university, then filter by university, field, supplementary application, co-op, or how many
+required courses you're missing. Each card shows the admission average, the required courses, and where your own
+average falls in the range.
+
+![Programs page](public/guide/programs.png)
+
+### For You — safety, match and reach
+
+Programs you qualify for, grouped by how your top 6 average compares with each program's admission range. Pick a field
+and a university to narrow the list.
+
+![For You page](public/guide/for-you.png)
+
+### Courses and marks
+
+Add your Grade 11 and Grade 12 courses. The profile works out your top 6, Grade 12 and Grade 11 averages, and each
+course page tracks tests and assignments so you can see your progress.
+
+| Your courses | One course's marks |
+| --- | --- |
+| ![Profile courses](public/guide/courses.png) | ![Course marks](public/guide/marks.png) |
+
+### Calendar
+
+Key dates for programs you've marked as interested (plus OUAC dates) are added automatically. You can add your own
+events too. Always double-check dates on the university's site.
+
+![Calendar](public/guide/calendar.png)
+
+### Application tips
+
+General advice plus summaries of Reddit posts from real applicants, filterable by topic, source and university.
+
+![Tips page](public/guide/tips.png)
+
+A guided tour runs on first login, and the **How to use** link at the bottom of every page opens the full guide.
+
+## Built with
+
+React + Vite, Tailwind CSS, Firebase (Auth, Firestore, Hosting), FullCalendar, lucide-react icons, and a Node.js
+scraper (cheerio) that runs weekly on GitHub Actions.
 
 ## Run locally
 
@@ -76,7 +130,7 @@ npm run scrape -- --limit 5          # quick test: 5 pages each, nothing written
 - If a university's results look broken (e.g. far fewer programs than last time), its old data is kept.
 - Each run writes `scraper/last-report.md` listing changes and programs that need review.
 - Manual fixes go in `scraper/overrides.json`.
-- Supported so far: Waterloo, UofT, Western, Carleton, uOttawa, York, Queen's, TMU, Laurier. See design.md 5.1 for the rest.
+- Supported so far: Waterloo, UofT, Western, Carleton, uOttawa, York, Queen's, TMU, Laurier (plus McMaster, imported by hand). See design.md 5.1 for the rest.
 - To add a university, copy an adapter in `scraper/universities/`, adjust the selectors, and add it to `index.js`.
   `node scraper/tools/inspect.js page.html` prints a page's headings to help find the right selectors.
 
@@ -101,8 +155,8 @@ sources and the date it was checked; re-check them each application cycle.
 
 - [x] Phase 1 — Navbar, routing, Programs search, program detail pages
 - [x] Phase 2 — Scraper for Waterloo, UofT, Western (McMaster is imported by hand — see above)
-- [ ] Phase 3 — Accounts, onboarding, profile & marks (code done; needs a Firebase project to test)
-- [ ] Phase 4 — Eligibility, top-6 average, safety/match/reach, favourites (code done; needs a Firebase project to test)
-- [ ] Phase 5 — Calendar, extracurriculars, dashboard (code done; needs a Firebase project to test)
-- [ ] Phase 6 — Deploy + weekly auto-scrape (workflows written; needs the one-time setup above)
-- [ ] Phase 7 — More universities (9 of 20 so far), 35 tips, mobile polish — in progress
+- [x] Phase 3 — Accounts, onboarding, profile & marks
+- [x] Phase 4 — Eligibility, top-6 average, safety/match/reach, favourites
+- [x] Phase 5 — Calendar, extracurriculars, dashboard
+- [x] Phase 6 — Deploy + weekly auto-scrape
+- [ ] Phase 7 — More universities (11 of 20 so far), tips, mobile polish — in progress
