@@ -1,4 +1,4 @@
-// Calendar events from three sources (design.md 7.7). Dates are "YYYY-MM-DD" strings and are
+// Calendar events from three sources. Dates are "YYYY-MM-DD" strings and are
 // treated as whole days in the student's own time zone.
 
 export const KIND = {

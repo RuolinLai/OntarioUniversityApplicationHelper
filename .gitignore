@@ -5,3 +5,4 @@ dist
 .firebase
 *.log
 scraper/.cache
+design.md

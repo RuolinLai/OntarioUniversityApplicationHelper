@@ -1,7 +1,7 @@
 import { admissionAverage } from './average.js'
 import { checkEligibility } from './eligibility.js'
 
-// Thresholds for design.md 7.4, in percentage points. Categories are measured against the top
+// Thresholds for the safety/match/reach categories, in percentage points. Categories are measured against the top
 // of the range, since being merely inside a range like "low to mid-90s" is not a safe bet.
 export const MATCH_MARGIN = 1 // match: high − 1 ≤ avg ≤ high + 1; safety: avg > high + 1
 export const REACH_GAP = 5 // reach: low − 5 ≤ avg < high − 1
@@ -29,7 +29,7 @@ export function assessProgram(program, userCodes, markTable) {
   return { program, eligibility, admission, category }
 }
 
-// Key courses for each field (design.md 7.5).
+// Key courses for each field.
 export const FIELD_KEY_COURSES = {
   Engineering: ['MCV4U', 'MHF4U', 'SPH4U', 'SCH4U'],
   'Computer Science / Math': ['MCV4U', 'MHF4U', 'MDM4U', 'ICS4U'],

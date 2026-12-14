@@ -9,7 +9,7 @@ import { useAuth } from '../hooks/useAuth.jsx'
 import { useStudent } from '../hooks/useStudent.js'
 import { usePageTitle } from '../hooks/usePageTitle.js'
 
-// Eligibility filter for signed-in students (design.md 7.3: not-eligible programs hidden by default).
+// Eligibility filter for signed-in students (not-eligible programs hidden by default).
 const ELIGIBILITY_FILTERS = {
   hide: 'Missing at most 1 course',
   eligible: 'Fully eligible only',

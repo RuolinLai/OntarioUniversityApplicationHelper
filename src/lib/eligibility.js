@@ -1,4 +1,4 @@
-// Prerequisite check (design.md 7.3). userCodes: every Grade 12 course the student has taken,
+// Prerequisite check. userCodes: every Grade 12 course the student has taken,
 // is taking or plans to take — they will all be done by the time offers are made.
 //
 // Returns { status, missing, belowMinimum }:

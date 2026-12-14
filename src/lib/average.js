@@ -4,7 +4,7 @@ import grade11Courses from '../data/grade11.json'
 // the marked ones that have one, so with no weights at all it is a plain mean.
 const hasWeight = (a) => a.weight != null && a.weight !== ''
 
-// Weighted course average (design.md 7.1). Only assessments with a usable mark count.
+// Weighted course average. Only assessments with a usable mark count.
 // Returns a percentage, or null if nothing has been entered yet.
 export function courseAverage(assessments = []) {
   const marked = assessments.filter((a) => {
@@ -57,7 +57,7 @@ export function estimateMode(value) {
   return ESTIMATE_MODES[value] ? value : DEFAULT_ESTIMATE_MODE
 }
 
-// Estimate a Grade 12 mark from the matching Grade 11 course (design.md 7.2 step 4).
+// Estimate a Grade 12 mark from the matching Grade 11 course.
 // grade11Marks: [{ code, mark }]. Returns { mark, from } or null (always null in 'none' mode).
 export function estimateFromGrade11(code12, grade11Marks, mode = DEFAULT_ESTIMATE_MODE) {
   if (mode === 'none') return null
@@ -118,7 +118,7 @@ export function topSixAverage(markTable, pinned = DEFAULT_PINNED) {
   return admissionAverage(pinned.length ? { prerequisites: { required: pinned } } : null, markTable)
 }
 
-// Admission average for one program (design.md 7.2): required courses first, then the best
+// Admission average for one program: required courses first, then the best
 // `count` courses of each "choose" group, then the highest remaining courses up to 6.
 // Pass program = null for a general top-6 average. Returns null if no course has a mark.
 export function admissionAverage(program, markTable) {

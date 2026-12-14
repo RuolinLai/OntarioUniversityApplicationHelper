@@ -6,7 +6,7 @@ marks, see which programs are a safety, match or reach, and keep every deadline 
 **Live site: https://onuniversityapplicationhelper.web.app**
 
 Program data (980 programs at 11 Ontario universities) is collected from official university websites and refreshed
-every week. See [design.md](design.md) for the full plan.
+every week.
 
 ![Dashboard](public/guide/welcome.png)
 
@@ -130,7 +130,7 @@ npm run scrape -- --limit 5          # quick test: 5 pages each, nothing written
 - If a university's results look broken (e.g. far fewer programs than last time), its old data is kept.
 - Each run writes `scraper/last-report.md` listing changes and programs that need review.
 - Manual fixes go in `scraper/overrides.json`.
-- Supported so far: Waterloo, UofT, Western, Carleton, uOttawa, York, Queen's, TMU, Laurier (plus McMaster, imported by hand). See design.md 5.1 for the rest.
+- Supported so far: Waterloo, UofT, Western, Carleton, uOttawa, York, Queen's, TMU, Laurier (plus McMaster, imported by hand).
 - To add a university, copy an adapter in `scraper/universities/`, adjust the selectors, and add it to `index.js`.
   `node scraper/tools/inspect.js page.html` prints a page's headings to help find the right selectors.
 
